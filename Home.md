@@ -1,5 +1,7 @@
 Welcome to the Gyroscope wiki!
 
+[[CommandLine]]
+
 # Gyroscope
 
 ## About 
